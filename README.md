@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Kuldeepbhai Vanani 👋
 
-<!--
-**kuldeepvanani/kuldeepvanani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **BCA Student** and passionate **Web & Software Developer** from India. I enjoy building practical web applications, automation tools, and exploring AI technologies.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech Stack & Skills
+- **Languages:** Python, C++, PHP, JavaScript, SQL, HTML, CSS
+- **Frameworks & Libraries:** React, Node.js, Streamlit, Flutter
+- **Tools:** Git, GitHub, VS Code, MySQL
+
+---
+
+### 🚀 Featured Projects
+- **Food Ordering System:** A complete web-based food ordering platform with database management and an admin dashboard.
+- **Online Movie Booking:** A dynamic ticket booking web application built using PHP and MySQL.
+- **AI & Automation Tools:** Exploring Python-based automation and AI evaluation workflows.
+
+---
+
+### 📫 Connect with Me
+- **GitHub:** [@kuldeepvanani](https://github.com)
